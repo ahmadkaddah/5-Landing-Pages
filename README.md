@@ -1,4 +1,12 @@
+<div align="center">
+
 # 🖥️ 5 Landing Pages
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+
+</div>
+
+---
 
 A collection of five landing-page designs, built to practice different page layouts and purposes.
 
@@ -20,11 +28,12 @@ A collection of five landing-page designs, built to practice different page layo
 
 ## Built with | التقنيات المستخدمة
 
-- HTML
-- CSS
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
 
-## Run locally | التشغيل محلياً
+---
 
-Open the folder of the page you want inside `5-Landing-Pages/`, then open its `index.html` in your browser.
+<div align="center">
 
-افتح مجلد الصفحة اللي بدك إياها داخل `5-Landing-Pages/`، وبعدها افتح ملف `index.html` تبعها بالمتصفح.
+Made by [Ahmad Kaddah](https://github.com/ahmadkaddah) ✨
+
+</div>
